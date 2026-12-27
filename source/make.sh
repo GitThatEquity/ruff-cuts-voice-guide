@@ -1,0 +1,1 @@
+python3 build.py && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --disable-gpu --user-data-dir="$(mktemp -d)" --no-pdf-header-footer --print-to-pdf="$PWD/Ruff-Cuts-Brand-Voice-Guide.pdf" "file://$PWD/guide.html" 2>&1 | tail -1
